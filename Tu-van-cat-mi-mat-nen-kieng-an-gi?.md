@@ -23,6 +23,7 @@ Tuy nhiên, nếu như bạn chỉ đang tìm hiểu về dịch vụ cắt mí 
 Hiện nay, nói đến thẩm mỹ nói chung, cắt mí mắt nói riêng thì Thu Cúc là điểm đến hoàn hảo cho phái đẹp. Tại đây, đọi ngũ bác sỹ là những người có tiếng trong nghề, không chỉ có con mắt thẩm mỹ tinh anh mà với hơn 20 năm thẩm mỹ của mình sẽ là sự đảm bảo cho bạn. Thu Cúc còn là địa chỉ đầu tiên được cấp phép hoạt động, bề dày lịch sử rất lâu đời nên bạn hoàn toàn có thể yên tâm khi đến THu CÚc. Hơn thế nữa, hiện nay Thu cúc vẫn còn đang áp dụng chương trình khuyến mãi và bảo hành sau dịch vụ cắt mí mắt.
 
 ![](https://thammythucuc.com.vn/wp-content/uploads/2014/12/cat-mi-mat-can-kieng-gi-3.jpg)
+
 Hi vọng với những chia sẻ về cắt mí mắt nên kiêng gì và bí quyết để có 1 ca cắt mí mắt hoàn hảo, đã phần nào giúp bạn có cho mình nhữn thông tin hữu ích cũng như lựa chọn chính xác nhất để đạt được vẻ đẹp như ý.
 
 **Nguồn:** [https://thammythucuc.com.vn/cat-mi-mat-can-kieng-gi](https://thammythucuc.com.vn/cat-mi-mat-can-kieng-gi)
